@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
   <component name="GradleSettings">
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
@@ -9,8 +10,16 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/CurrentWeatherDataBinding/app" />
             <option value="$PROJECT_DIR$/GuessTheNumber/app" />
+            <option value="$PROJECT_DIR$/MVVMDemo/app" />
+            <option value="$PROJECT_DIR$/Memorina/app" />
+            <option value="$PROJECT_DIR$/PeopleList/app" />
+            <option value="$PROJECT_DIR$/PortraitLandscape/app" />
             <option value="$PROJECT_DIR$/RandomFilm/app" />
+            <option value="$PROJECT_DIR$/Snowflakes/app" />
+            <option value="$PROJECT_DIR$/TestCanvas/app" />
+            <option value="$PROJECT_DIR$/WeatherApp/app" />
           </set>
         </option>
       </GradleProjectSettings>
