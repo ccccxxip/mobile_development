@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+array first_names
+array last_names
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnAddPerson
+id main
+id rvPeople
+id tvName
+id tvTitle
+layout activity_main
+layout item_person
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string btn_add_person
+string title_app
+style Base.Theme.PeopleList
+style Theme.PeopleList
+xml backup_rules
+xml data_extraction_rules

@@ -50,3 +50,6 @@ project(":CurrentWeatherDataBinding").projectDir = file("CurrentWeatherDataBindi
 
 include(":Memorina")
 project(":Memorina").projectDir = file("Memorina/app")
+
+include(":PeopleList")
+project(":PeopleList").projectDir = file("PeopleList/app")

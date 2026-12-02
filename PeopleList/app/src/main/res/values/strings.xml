@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Список людей</string>
+    <string name="title_app">Список людей</string>
+    <string name="btn_add_person">Добавить человека</string>
+
+    <string-array name="first_names">
+        <item>Иван</item>
+        <item>Алексей</item>
+        <item>Сергей</item>
+        <item>Елена</item>
+        <item>Ольга</item>
+        <item>Анна</item>
+        <item>Михаил</item>
+        <item>Дмитрий</item>
+        <item>Татьяна</item>
+        <item>Мария</item>
+    </string-array>
+
+    <string-array name="last_names">
+        <item>Иванов</item>
+        <item>Петров</item>
+        <item>Сидоров</item>
+        <item>Смирнов</item>
+        <item>Кузнецов</item>
+        <item>Попов</item>
+        <item>Васильев</item>
+        <item>Соколов</item>
+        <item>Новиков</item>
+        <item>Морозов</item>
+    </string-array>
+</resources>

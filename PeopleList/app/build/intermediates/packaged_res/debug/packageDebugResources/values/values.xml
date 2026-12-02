@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="first_names">
+        <item>Иван</item>
+        <item>Алексей</item>
+        <item>Сергей</item>
+        <item>Елена</item>
+        <item>Ольга</item>
+        <item>Анна</item>
+        <item>Михаил</item>
+        <item>Дмитрий</item>
+        <item>Татьяна</item>
+        <item>Мария</item>
+    </string-array>
+    <string-array name="last_names">
+        <item>Иванов</item>
+        <item>Петров</item>
+        <item>Сидоров</item>
+        <item>Смирнов</item>
+        <item>Кузнецов</item>
+        <item>Попов</item>
+        <item>Васильев</item>
+        <item>Соколов</item>
+        <item>Новиков</item>
+        <item>Морозов</item>
+    </string-array>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Список людей</string>
+    <string name="btn_add_person">Добавить человека</string>
+    <string name="title_app">Список людей</string>
+    <style name="Base.Theme.PeopleList" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+    <style name="Theme.PeopleList" parent="Base.Theme.PeopleList"/>
+</resources>

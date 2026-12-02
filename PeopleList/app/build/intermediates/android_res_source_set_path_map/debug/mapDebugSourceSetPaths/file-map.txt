@@ -1,0 +1,8 @@
+com.example.peoplelist.PeopleList-pngs-0 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/PeopleList/app/build/generated/res/pngs/debug
+com.example.peoplelist.PeopleList-updated_navigation_xml-1 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/PeopleList/app/build/generated/updated_navigation_xml/debug
+com.example.peoplelist.PeopleList-packageDebugResources-2 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/PeopleList/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.peoplelist.PeopleList-packageDebugResources-3 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/PeopleList/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.peoplelist.PeopleList-debug-4 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/PeopleList/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.peoplelist.PeopleList-debug-5 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/PeopleList/app/src/debug/res
+com.example.peoplelist.PeopleList-main-6 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/PeopleList/app/src/main/res
+gradleHome-0 /Users/alenasemenova/.gradle
