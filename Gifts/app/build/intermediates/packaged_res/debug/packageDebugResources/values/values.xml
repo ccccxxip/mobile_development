@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Подарки</string>
+    <string name="app_title">Открой свой подарок!</string>
+    <string name="btn_close_gift">Закрыть подарок</string>
+    <string name="btn_open_gift">Открыть подарок</string>
+    <string name="gift_desc">Изображение подарка</string>
+    <style name="Base.Theme.Gifts" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+    <style name="Theme.Gifts" parent="Base.Theme.Gifts"/>
+</resources>

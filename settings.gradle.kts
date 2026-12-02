@@ -53,3 +53,6 @@ project(":Memorina").projectDir = file("Memorina/app")
 
 include(":PeopleList")
 project(":PeopleList").projectDir = file("PeopleList/app")
+
+include(":Gifts")
+project(":Gifts").projectDir = file("Gifts/app")

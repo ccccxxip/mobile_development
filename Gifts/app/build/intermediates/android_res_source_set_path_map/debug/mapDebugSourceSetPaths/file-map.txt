@@ -1,0 +1,8 @@
+com.example.gifts.Gifts-pngs-0 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/Gifts/app/build/generated/res/pngs/debug
+com.example.gifts.Gifts-updated_navigation_xml-1 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/Gifts/app/build/generated/updated_navigation_xml/debug
+com.example.gifts.Gifts-packageDebugResources-2 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/Gifts/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.gifts.Gifts-packageDebugResources-3 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/Gifts/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.gifts.Gifts-debug-4 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/Gifts/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.gifts.Gifts-debug-5 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/Gifts/app/src/debug/res
+com.example.gifts.Gifts-main-6 /Users/alenasemenova/AndroidStudioProjects/GuessTheNumber/Gifts/app/src/main/res
+gradleHome-0 /Users/alenasemenova/.gradle
