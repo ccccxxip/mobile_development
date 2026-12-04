@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="crypto_list">
+        <item>BTC</item>
+        <item>ETH</item>
+        <item>SOL</item>
+        <item>XRP</item>
+        <item>DOGE</item>
+    </string-array>
+    <string-array name="fiat_list">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>RUB</item>
+        <item>JPY</item>
+    </string-array>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">CryptoWatch</string>
+    <string name="app_title">Котировки криптовалют</string>
+    <string name="btn_fetch">Обновить курс</string>
+    <string name="history_title">История котировок:</string>
+    <string name="label_crypto">Криптовалюта:</string>
+    <string name="label_fiat">Фиатная валюта:</string>
+    <string name="label_timer">Автообновление (сек):</string>
+    <style name="Base.Theme.CryptoWatch" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+    <style name="Theme.CryptoWatch" parent="Base.Theme.CryptoWatch"/>
+</resources>

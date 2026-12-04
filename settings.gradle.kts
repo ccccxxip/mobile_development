@@ -56,3 +56,6 @@ project(":PeopleList").projectDir = file("PeopleList/app")
 
 include(":Gifts")
 project(":Gifts").projectDir = file("Gifts/app")
+
+include(":CryptoWatch")
+project(":CryptoWatch").projectDir = file("CryptoWatch/app")

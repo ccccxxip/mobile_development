@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CryptoWatch</string>
+    <string name="app_title">Котировки криптовалют</string>
+    <string name="label_crypto">Криптовалюта:</string>
+    <string name="label_fiat">Фиатная валюта:</string>
+    <string name="btn_fetch">Обновить курс</string>
+    <string name="label_timer">Автообновление (сек):</string>
+    <string name="history_title">История котировок:</string>
+
+    <string-array name="crypto_list">
+        <item>BTC</item>
+        <item>ETH</item>
+        <item>SOL</item>
+        <item>XRP</item>
+        <item>DOGE</item>
+    </string-array>
+
+    <string-array name="fiat_list">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>RUB</item>
+        <item>JPY</item>
+    </string-array>
+</resources>
