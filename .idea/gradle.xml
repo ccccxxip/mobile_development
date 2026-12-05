@@ -10,7 +10,9 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/CryptoWatch/app" />
             <option value="$PROJECT_DIR$/CurrentWeatherDataBinding/app" />
+            <option value="$PROJECT_DIR$/Gifts/app" />
             <option value="$PROJECT_DIR$/GuessTheNumber/app" />
             <option value="$PROJECT_DIR$/MVVMDemo/app" />
             <option value="$PROJECT_DIR$/Memorina/app" />
