@@ -59,3 +59,6 @@ project(":Gifts").projectDir = file("Gifts/app")
 
 include(":CryptoWatch")
 project(":CryptoWatch").projectDir = file("CryptoWatch/app")
+
+include(":RecyclerViewK25")
+project(":RecyclerViewK25").projectDir = file("RecyclerViewK25/app")

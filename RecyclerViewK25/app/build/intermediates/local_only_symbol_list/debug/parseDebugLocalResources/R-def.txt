@@ -1,0 +1,30 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color palette_blue
+color palette_cyan
+color palette_deep_orange
+color palette_deep_purple
+color palette_green
+color palette_indigo
+color palette_orange
+color palette_pink
+color palette_purple
+color palette_red
+color palette_teal
+color palette_yellow
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id color
+id rview
+layout activity_main
+layout item
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string template
+style Base.Theme.RecyclerViewK25
+style Theme.RecyclerViewK25
+xml backup_rules
+xml data_extraction_rules
